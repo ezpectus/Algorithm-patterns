@@ -40,7 +40,7 @@ Lyndon Words + applications
 Palindrome Partition DP
 Eertree + DP
 Number Theoretic Transform standalone
-
+Лукаса  теорема
 ```
 
 ## Прочее / системное:
