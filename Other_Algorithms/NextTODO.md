@@ -97,3 +97,18 @@ Flood Fill
 Topological Sort
 Cycle Detection 
 ```
+
+---
+
+## План на 2026-12-29 (завтра)
+
+**Algorithm-patterns — аудит покрытия + недостающие базовые гайды:**
+1. Пройтись по папкам (BFS_Pattern, DFS_Pattern, Two Pointers Pattern, Sliding-Window, GreedyPattern, Dynamic_Programming, Union_FIND, MergeSort, AlgoTricks, Other_Algorithms) — составить фактический список файлов.
+2. Написать недостающие базовые гайды (по списку выше + из аудита): GCD/LCM (Euclid), Sieve of Eratosthenes, Fast Power, BFS/DFS standalone, Flood Fill, Topological Sort, Cycle Detection, Dutch National Flag, Trapping Rain Water, Quick Select, Counting Sort, Kadane, prefix sum, binary search, monotonic stack/queue, backtracking-база, heap/priority queue паттерн.
+3. Коммит на каждый гайд, в конце пуш.
+
+**LeetCode-solutions — продолжить очередь Medium:**
+4. Следующий батч ниже 3542: 3527, 3524, 3523, 3521 (SQL), 3517, 3514, 3513, 3508, 3503, 3497...
+5. Каждая задача: канон-формат, gen.js по примерам + свои брутфорс-стресстесты под задачу, коммит на каждую, трекер, пуш.
+
+**Тесты:** под каждую задачу сам придумываю стресстесты (наивное решение vs оптимальное на случайных входах) — жёстко гонять, не полагаться только на примеры.
